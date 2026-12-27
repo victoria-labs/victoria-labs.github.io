@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Our Kitchen – Interactive Demo &amp; Case Study · Victoria Noblitt</title>
-<meta name="description" content="Interactive Smart Baking Scaler demo and engineering case study for Our Kitchen, a full-stack Python/Flask, SQLite, and Docker web application by Victoria Noblitt.">
+<title>Our Kitchen – Local Grocery List &amp; Recipe Planner · Victoria Noblitt</title>
+<meta name="description" content="Walkthrough and example screenshots of Our Kitchen, a local grocery list and recipe planner web app built by Victoria Noblitt.">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
@@ -22,70 +22,45 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.7 "Jost
 main{max-width:56rem;margin:0 auto;padding:0 1.5rem}
 h1,h2,h3{font-family:"Fraunces",Georgia,serif;margin:0;letter-spacing:-.02em}
 a{color:inherit}
-a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+a:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 ::selection{background:var(--pink);color:#000}
 
-header{padding:3rem 0 2.75rem}
+header{padding:3rem 0 2.5rem}
 .back{display:inline-block;text-decoration:none;font-weight:500;margin-bottom:1.5rem;background:linear-gradient(var(--pink),var(--pink)) 0 100%/100% 3px no-repeat;padding-bottom:2px;transition:background-size .25s}
 .back:hover{background-size:100% 100%}
-h1{font-size:clamp(2.6rem,9vw,5.4rem);line-height:.98;font-weight:500}
+h1{font-size:clamp(2.6rem,9vw,5.2rem);line-height:.98;font-weight:500}
 h1 .dot{color:var(--pink)}
-.subtitle{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(1.2rem,3vw,1.65rem);line-height:1.4;max-width:42rem;margin:1.25rem 0 0}
+.subtitle{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(1.2rem,3vw,1.6rem);line-height:1.4;max-width:40rem;margin:1.15rem 0 0}
 
-.cta-row{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.75rem}
-.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1.2rem;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:500;font-size:.98rem;background:#fff;color:var(--ink);cursor:pointer;transition:background .2s,color .2s,transform .15s}
-.btn:hover{background:var(--pink);transform:translateY(-1px)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;padding:.5rem 1.2rem;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:500;font-size:.98rem;background:#fff;color:var(--ink);transition:background .2s,color .2s}
+.btn:hover{background:var(--pink)}
 .btn.primary{background:var(--ink);color:#fff}
 .btn.primary:hover{background:var(--pink);color:var(--ink)}
 
-section{padding:3rem 0;border-top:1px solid var(--line)}
+section{padding:2.75rem 0;border-top:1px solid var(--line)}
 h2{font-size:2rem;font-weight:600;margin-bottom:1.25rem;display:inline-block;background:linear-gradient(var(--blush),var(--blush)) 0 88%/100% .4em no-repeat}
-.lead{max-width:42rem;margin:0 0 1.5rem;font-size:1.08rem}
 
-/* Interactive Smart Baking Scaler Widget */
-.demo-box{border:1.5px solid var(--ink);padding:1.65rem;background:#fff}
-.recipe-tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
-.tab-btn{font:500 .95rem/1.4 "Jost",system-ui,sans-serif;border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:.4rem .95rem;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
-.tab-btn:hover{background:var(--blush)}
-.tab-btn.active{background:var(--ink);color:#fff}
+.step{margin:0 0 3rem}
+.step:last-child{margin-bottom:0}
+.step-head{display:flex;align-items:baseline;gap:.85rem;flex-wrap:wrap;margin-bottom:.45rem}
+.step-num{font-size:.85rem;font-weight:500;border:1.5px solid var(--ink);background:var(--blush);padding:.05rem .65rem;border-radius:999px;line-height:1.5}
+.step h3{font-size:1.5rem;font-weight:500}
+.step p{margin:0 0 1rem;max-width:42rem;color:var(--muted)}
+.shot{margin:0;border:1.5px solid var(--ink);background:#faf8f5;overflow:hidden}
+.shot img{display:block;width:100%;height:auto}
 
-.controls{display:grid;grid-template-columns:1fr auto;gap:1rem 1.5rem;align-items:end;padding-bottom:1.25rem;border-bottom:1px solid var(--blush)}
-.field label{display:block;font-weight:500;font-size:.92rem;margin-bottom:.35rem}
-.qty-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
-.qty-input{width:6.2rem;padding:.42rem .7rem;font:500 1.1rem "Jost",system-ui,sans-serif;border:1.5px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink)}
-.preset-btn{font:500 .88rem "Jost",system-ui,sans-serif;border:1.5px solid var(--ink);background:#fff;padding:.35rem .7rem;border-radius:999px;cursor:pointer}
-.preset-btn:hover{background:var(--blush)}
-.toggle-wrap{display:flex;align-items:center;gap:.55rem;font-weight:500;font-size:.95rem;cursor:pointer;user-select:none;padding-bottom:.35rem}
-.toggle-wrap input{width:1.15rem;height:1.15rem;accent-color:var(--pink);cursor:pointer}
+.changes-list{margin:0;padding:0;list-style:none}
+.changes-list li{padding:.65rem 0;border-bottom:1px solid var(--blush);max-width:44rem}
+.changes-list strong{font-weight:500}
 
-.summary-bar{display:flex;flex-wrap:wrap;gap:.65rem 1.25rem;align-items:center;margin:1.25rem 0;padding:.9rem 1.1rem;background:var(--blush);border-left:4px solid var(--pink)}
-.metric-pill{font-weight:500;font-size:.95rem;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:.1rem .7rem;font-variant-numeric:tabular-nums}
-.reason-text{margin:0;font-size:.98rem;flex:1 1 18rem}
-
-.ing-table{width:100%;border-collapse:collapse;margin-top:.5rem;font-size:1rem}
-.ing-table th{text-align:left;font-weight:500;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);padding:.5rem .4rem;border-bottom:1.5px solid var(--ink)}
-.ing-table td{padding:.65rem .4rem;border-bottom:1px solid var(--blush);vertical-align:top}
-.ing-table .num{font-variant-numeric:tabular-nums;white-space:nowrap}
-.scaled-qty{font-weight:500}
-.egg-badge{display:inline-block;margin-left:.45rem;font-size:.78rem;border:1.5px solid var(--ink);border-radius:999px;padding:0 .5rem;background:var(--blush)}
-
-/* Case Study Grid */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1.25rem;margin-top:1rem}
-.card{border:1.5px solid var(--ink);padding:1.25rem 1.35rem;background:#fff}
-.card h3{font-size:1.3rem;font-weight:500;margin-bottom:.5rem}
-.card p{margin:0;font-size:.98rem}
-
-.code-block{background:#111;color:#fff;padding:1rem 1.2rem;overflow-x:auto;font:400 .9rem/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;border-radius:4px;margin:1rem 0}
-.code-block .hl{color:var(--pink)}
+.stack-list{display:flex;flex-wrap:wrap;gap:.55rem;list-style:none;padding:0;margin:0 0 1rem}
+.stack-list li{border:1.5px solid var(--ink);padding:.1rem .8rem;border-radius:999px;font-size:.95rem;background:#fff}
 
 footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
 
-@media (max-width:38rem){
-  .controls{grid-template-columns:1fr}
-  .demo-box{padding:1.15rem}
-}
 @media (prefers-reduced-motion:reduce){
-  .back,.btn,.tab-btn{transition:none}
+  .back,.btn{transition:none}
 }
 </style>
 </head>
@@ -94,102 +69,82 @@ footer{padding:2rem 0 3rem;border-top:1px solid var(--line);color:var(--muted);f
   <header>
     <a class="back" href="index.html">← Back to Victoria Noblitt</a>
     <h1>Our Kitchen<span class="dot">.</span></h1>
-    <p class="subtitle">A self-hosted full-stack kitchen operations app built in Python, Flask, SQLite (WAL), and Docker—from real high-volume pastry production needs.</p>
+    <p class="subtitle">A local grocery list and recipe planner web app built to run on a laptop or Raspberry Pi at home.</p>
     <div class="cta-row">
-      <a class="btn primary" href="#demo">Try Live Baking Scaler ↓</a>
-      <a class="btn" href="https://github.com/victoria-labs/our-kitchen" target="_blank" rel="noopener">GitHub Repository</a>
-      <a class="btn" href="https://github.com/victoria-labs/our-kitchen/blob/main/docs/openapi.yaml" target="_blank" rel="noopener">OpenAPI Spec</a>
-      <a class="btn" href="https://github.com/victoria-labs/our-kitchen/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture Docs</a>
+      <a class="btn primary" href="https://github.com/victoria-labs/Our-kitchen" target="_blank" rel="noopener">View on GitHub</a>
+      <a class="btn" href="#walkthrough">See walkthrough ↓</a>
     </div>
   </header>
 
-  <section id="demo">
-    <h2>Interactive Demo: Smart Baking Scaler</h2>
-    <p class="lead">Standard recipe scalers blindly multiply ingredients—giving you <em>2.4 eggs</em> or <em>3.375 cups of flour</em>. Below is a live browser port of Our Kitchen’s <code>bake_engine.py</code> optimizer: it searches clean multipliers that keep eggs whole, snap cup/spoon fractions to real measuring tools, and scale inline metric weights.</p>
+  <section id="walkthrough">
+    <h2>App Walkthrough &amp; Examples</h2>
 
-    <div class="demo-box" aria-live="polite">
-      <div class="recipe-tabs" role="tablist" aria-label="Sample pastry recipes">
-        <button type="button" class="tab-btn active" data-recipe="cookies">Brown Butter Chocolate Chip Cookies (24)</button>
-        <button type="button" class="tab-btn" data-recipe="brulee">Vanilla Crème Brûlée (6)</button>
-        <button type="button" class="tab-btn" data-recipe="brioche">Flaky Brioche Cinnamon Rolls (12)</button>
+    <article class="step">
+      <div class="step-head">
+        <span class="step-num">Step 1</span>
+        <h3>Guided Welcome Tour</h3>
       </div>
+      <p>First-time visitors get an interactive 3-step Welcome Tour right on the Home screen pointing out how to add recipes, open the grocery list, and manage who is eating.</p>
+      <figure class="shot">
+        <img src="images/ok-tour.png" alt="Our Kitchen Home screen showing the Step 1 Welcome Tour spotlight pointing to the Add Recipe button">
+      </figure>
+    </article>
 
-      <div class="controls">
-        <div class="field">
-          <label for="targetYield">Target servings / pieces</label>
-          <div class="qty-row">
-            <input id="targetYield" class="qty-input" type="number" min="1" max="500" value="36">
-            <button type="button" class="preset-btn" data-mult="0.5">½×</button>
-            <button type="button" class="preset-btn" data-mult="1">1×</button>
-            <button type="button" class="preset-btn" data-val="36">36</button>
-            <button type="button" class="preset-btn" data-val="60">60</button>
-            <button type="button" class="preset-btn" data-val="100">100</button>
-          </div>
-        </div>
-        <label class="toggle-wrap">
-          <input id="smartRound" type="checkbox" checked>
-          <span>Smart Baker Rounding (whole eggs)</span>
-        </label>
+    <article class="step">
+      <div class="step-head">
+        <span class="step-num">Step 2</span>
+        <h3>Recipe Library &amp; Allergy Safe Mode</h3>
       </div>
+      <p>Save recipes from links, PDFs, or text and filter them by category or search. Kitchen Safe Mode checks who is eating and hides or flags recipes with household allergens.</p>
+      <figure class="shot">
+        <img src="images/ok-recipes.png" alt="Our Kitchen Recipe Library showing active diners, Kitchen Safe Mode allergy filtering, search bar, and recipe cards">
+      </figure>
+    </article>
 
-      <div class="summary-bar">
-        <span class="metric-pill" id="multPill">2× batch</span>
-        <span class="metric-pill" id="yieldPill">48 servings</span>
-        <p class="reason-text" id="reasonText"></p>
+    <article class="step">
+      <div class="step-head">
+        <span class="step-num">Step 3</span>
+        <h3>Weekly Meal Planner</h3>
       </div>
+      <p>Add breakfast, lunch, and dinner bubbles for each day of the week—portions adjust to how many people are eating, and one button sends the whole week straight to the grocery list.</p>
+      <figure class="shot">
+        <img src="images/ok-plan.png" alt="Our Kitchen Weekly Meal Planner showing active diner preferences and daily meal slots">
+      </figure>
+    </article>
 
-      <table class="ing-table">
-        <thead>
-          <tr>
-            <th>Original (Base)</th>
-            <th>Scaled Amount</th>
-            <th>Ingredient</th>
-          </tr>
-        </thead>
-        <tbody id="ingBody"></tbody>
-      </table>
-    </div>
+    <article class="step">
+      <div class="step-head">
+        <span class="step-num">Step 4</span>
+        <h3>Auto-Sorted Grocery List</h3>
+      </div>
+      <p>Queued recipes automatically combine shared ingredients (like garlic across multiple dinners) and group every item by grocery aisle so shopping is fast and organized.</p>
+      <figure class="shot">
+        <img src="images/ok-grocery.png" alt="Our Kitchen Grocery List automatically grouped into Produce, Meat and Seafood, and Dairy and Eggs aisles">
+      </figure>
+    </article>
   </section>
 
-  <section id="architecture">
-    <h2>Engineering &amp; Sustainment Highlights</h2>
-    <p class="lead">Our Kitchen was designed not just to work on day one, but to be straightforward to test, troubleshoot, secure, and maintain over time.</p>
-    <div class="cards">
-      <div class="card">
-        <h3>REST API v1 &amp; OpenAPI</h3>
-        <p>Versioned JSON endpoints (<code>/api/v1/recipes</code>, <code>/api/v1/bake/scale</code>, <code>/api/v1/grocery</code>, <code>/api/v1/meal-plan</code>, <code>/api/v1/diagnostics</code>) documented in an OpenAPI 3.0 spec.</p>
-      </div>
-      <div class="card">
-        <h3>Sustainment &amp; Diagnostics</h3>
-        <p>Live <code>/api/health</code> readiness probe plus an Admin System Diagnostics page checking SQLite WAL integrity (<code>PRAGMA quick_check</code>), table counts, rolling p50/p95 latency, and recent error telemetry.</p>
-      </div>
-      <div class="card">
-        <h3>Security Hardening</h3>
-        <p>Redirect-hop SSRF validation on URL imports, HTML-safe JSON serialization against <code>&lt;/script&gt;</code> XSS, CSRF Origin checks, sliding-window rate limiting, HTTP security headers, and a non-root Docker container.</p>
-      </div>
-      <div class="card">
-        <h3>Automated Tests &amp; CI/CD</h3>
-        <p>17 automated <code>pytest</code> unit, security, and API integration tests plus <code>ruff</code> linting and a live Docker <code>/api/health</code> smoke test running in GitHub Actions on every push.</p>
-      </div>
-      <div class="card">
-        <h3>Multi-Source Ingestion</h3>
-        <p>Deterministic regex parser for PDFs, SSRF-safe JSON-LD web scraper, offline English/Spanish Tesseract OCR cookbook scanning, and optional LAN-only Ollama AI assistance.</p>
-      </div>
-      <div class="card">
-        <h3>Dual LAN &amp; Cloud Runtime</h3>
-        <p>Runs locally on a laptop or Raspberry Pi (<code>arm64</code>) with dual HTTP/HTTPS + PWA offline grocery sync, or in single-port cloud mode (<code>DEMO_MODE=1</code>) via Docker.</p>
-      </div>
-    </div>
+  <section id="process">
+    <h2>How I Built &amp; Refined It</h2>
+    <p style="margin:0 0 1rem;max-width:44rem">I prototyped Our Kitchen using Gemini and then reviewed, tested, and edited it hands-on so it works cleanly for everyday home use and is safe to share publicly.</p>
+    <ul class="changes-list">
+      <li><strong>Kept personal data private:</strong> Added strict ignore rules and a security audit so personal databases, local keys, and passwords never get uploaded, and fixed edge-case web security bugs.</li>
+      <li><strong>Added a safe Demo Mode:</strong> Built sample recipes and demo profiles so anyone can preview the app without seeing real household data.</li>
+      <li><strong>Made onboarding &amp; setup easier:</strong> Included the 3-step Welcome Tour for new users, plus automated tests and Docker packaging so it runs reliably on a laptop or Raspberry Pi.</li>
+      <li><strong>Focused on everyday usefulness:</strong> Simplified the workflow around saving recipes, filtering household allergies, planning weekly meals, and auto-sorting groceries by aisle.</li>
+    </ul>
   </section>
 
-  <section id="run">
-    <h2>Run the Full App in 1 Command</h2>
-    <p class="lead">Want to explore the full Python/Flask app (Recipes, Meal Planner, Offline Grocery List, Allergen Safety, and System Diagnostics) locally with pre-seeded demo data?</p>
-    <pre class="code-block">git clone https://github.com/victoria-labs/our-kitchen.git
-cd our-kitchen
-docker build -t our-kitchen .
-docker run --rm -p 8000:8000 -e PORT=8000 -e <span class="hl">DEMO_MODE=1</span> our-kitchen</pre>
-    <p>Then open <code>http://localhost:8000</code> and visit <code>/bake</code> or <code>/admin/diagnostics</code>.</p>
+  <section id="built-with">
+    <h2>Built With</h2>
+    <ul class="stack-list">
+      <li>Python</li>
+      <li>Flask</li>
+      <li>SQLite</li>
+      <li>Docker</li>
+      <li>HTML / CSS / JavaScript</li>
+    </ul>
+    <p style="margin:0;max-width:40rem;color:var(--muted)">Runs locally inside a Docker container so all recipes, meal plans, and grocery lists stay private on your own network.</p>
   </section>
 
   <footer>
@@ -197,244 +152,5 @@ docker run --rm -p 8000:8000 -e PORT=8000 -e <span class="hl">DEMO_MODE=1</span>
     <a href="index.html">← Back to portfolio</a>
   </footer>
 </main>
-
-<script>
-(function(){
-  var RECIPES = {
-    cookies: {
-      name: 'Brown Butter Chocolate Chip Cookies',
-      base: 24,
-      unitLabel: 'cookies',
-      ingredients: [
-        {q:1, orig:'1', u:'cup', i:'unsalted butter (227 g)', egg:false},
-        {q:1, orig:'1', u:'cup', i:'dark brown sugar (200 g)', egg:false},
-        {q:0.5, orig:'1/2', u:'cup', i:'granulated sugar (100 g)', egg:false},
-        {q:2, orig:'2', u:'', i:'large eggs', egg:true},
-        {q:2, orig:'2', u:'tsp', i:'pure vanilla extract', egg:false},
-        {q:2.25, orig:'2 1/4', u:'cups', i:'all-purpose flour (280 g)', egg:false},
-        {q:1, orig:'1', u:'tsp', i:'baking soda', egg:false},
-        {q:1, orig:'1', u:'tsp', i:'kosher salt', egg:false},
-        {q:2, orig:'2', u:'cups', i:'dark chocolate chunks (340 g)', egg:false},
-        {q:1, orig:'1', u:'tsp', i:'flaky sea salt', egg:false}
-      ]
-    },
-    brulee: {
-      name: 'Classic French Vanilla Crème Brûlée',
-      base: 6,
-      unitLabel: 'ramekins',
-      ingredients: [
-        {q:2, orig:'2', u:'cups', i:'heavy cream (480 ml)', egg:false},
-        {q:1, orig:'1', u:'', i:'vanilla bean, split and scraped', egg:false},
-        {q:5, orig:'5', u:'', i:'large egg yolks', egg:true},
-        {q:0.5, orig:'1/2', u:'cup', i:'granulated sugar (100 g)', egg:false},
-        {q:0.25, orig:'1/4', u:'tsp', i:'fine sea salt', egg:false},
-        {q:6, orig:'6', u:'tbsp', i:'superfine sugar for caramelizing', egg:false}
-      ]
-    },
-    brioche: {
-      name: 'Flaky Brioche Cinnamon Rolls',
-      base: 12,
-      unitLabel: 'rolls',
-      ingredients: [
-        {q:3.5, orig:'3 1/2', u:'cups', i:'bread flour (440 g)', egg:false},
-        {q:0.75, orig:'3/4', u:'cup', i:'warm whole milk (180 ml)', egg:false},
-        {q:2.25, orig:'2 1/4', u:'tsp', i:'active dry yeast', egg:false},
-        {q:0.25, orig:'1/4', u:'cup', i:'granulated sugar (50 g)', egg:false},
-        {q:2, orig:'2', u:'', i:'large eggs', egg:true},
-        {q:0.5, orig:'1/2', u:'cup', i:'unsalted butter, softened (115 g)', egg:false},
-        {q:1, orig:'1', u:'tsp', i:'fine sea salt', egg:false},
-        {q:0.75, orig:'3/4', u:'cup', i:'dark brown sugar (150 g)', egg:false},
-        {q:2, orig:'2', u:'tbsp', i:'ground cinnamon', egg:false},
-        {q:4, orig:'4', u:'oz', i:'cream cheese, softened (113 g)', egg:false}
-      ]
-    }
-  };
-
-  function fmtQty(val){
-    if(val <= 0) return '';
-    var whole = Math.floor(val + 1e-6);
-    var rem = val - whole;
-    var map = [
-      [0, ''], [0.125, '1/8'], [0.25, '1/4'], [1/3, '1/3'],
-      [0.5, '1/2'], [2/3, '2/3'], [0.75, '3/4'], [1, '']
-    ];
-    for(var k=0;k<map.length;k++){
-      if(Math.abs(rem - map[k][0]) < 0.03){
-        if(map[k][0] === 1) return String(whole + 1);
-        if(!map[k][1]) return String(whole);
-        return whole ? (whole + ' ' + map[k][1]) : map[k][1];
-      }
-    }
-    return String(Math.round(val * 100) / 100);
-  }
-
-  function snapBakerQty(val, unit, isEgg, smartRound){
-    if(!smartRound) return fmtQty(val);
-    if(isEgg) return String(Math.max(1, Math.round(val)));
-    var u = (unit || '').toLowerCase();
-    if(!u){
-      var s = Math.max(0.5, Math.round(val * 2) / 2);
-      return fmtQty(s);
-    }
-    if((u === 'tsp' || u === 'tbsp') && val < 1){
-      var small = [0.125, 0.25, 1/3, 0.5, 2/3, 0.75, 1];
-      var bestS = small.reduce(function(a,b){return Math.abs(val-b)<Math.abs(val-a)?b:a});
-      return fmtQty(bestS);
-    }
-    var whole = Math.floor(val);
-    var rem = val - whole;
-    var fracs = whole >= 4 ? [0, 0.25, 0.5, 0.75, 1] : [0, 0.25, 1/3, 0.5, 2/3, 0.75, 1];
-    var bestF = fracs.reduce(function(a,b){return Math.abs(rem-b)<Math.abs(rem-a)?b:a});
-    return fmtQty(Math.max(0.25, whole + bestF));
-  }
-
-  function cleanlinessScore(val, isEgg){
-    if(val <= 0) return 0;
-    var nearest = Math.round(val);
-    if(isEgg){
-      if(nearest >= 1 && Math.abs(val - nearest) <= 0.03) return 14;
-      return -18 * Math.abs(val - Math.max(1, nearest));
-    }
-    if(Math.abs(val - nearest) <= 0.03) return 3;
-    if(Math.abs(val * 2 - Math.round(val * 2)) <= 0.04) return 2;
-    if(Math.abs(val * 4 - Math.round(val * 4)) <= 0.05 || Math.abs(val * 3 - Math.round(val * 3)) <= 0.05) return 1.2;
-    return -1.2;
-  }
-
-  function scaleInlineWeights(text, mult, smartRound){
-    if(Math.abs(mult - 1) < 0.015) return text;
-    return text.replace(/\((\d+(?:\.\d+)?)\s*(g|ml)\)/gi, function(_, num, unit){
-      var v = parseFloat(num) * mult;
-      var out = smartRound ? (v >= 50 ? Math.round(v / 5) * 5 : Math.max(1, Math.round(v))) : Math.round(v * 10) / 10;
-      return '(' + out + ' ' + unit + ')';
-    });
-  }
-
-  function smartBakeScale(recipe, target, smartRound){
-    var base = recipe.base;
-    var rawMult = target / base;
-    var bestMult = rawMult;
-
-    if(smartRound){
-      var candSet = {};
-      function addCand(v){ if(v > 0) candSet[v.toFixed(5)] = v; }
-      addCand(rawMult);
-      [0.5,0.75,1,1.25,1.5,1.75,2,2.5,3,3.5,4,5,6,8,10,12,15,20].forEach(function(k){
-        if(k >= rawMult * 0.55 && k <= rawMult * 1.65 + 0.5) addCand(k);
-      });
-      for(var ki=Math.max(1, Math.floor(rawMult)-1); ki<=Math.ceil(rawMult)+2; ki++){
-        addCand(ki); addCand(ki + 0.5);
-      }
-      recipe.ingredients.forEach(function(ing){
-        if(!ing.egg) return;
-        var approx = ing.q * rawMult;
-        for(var ke=Math.max(1, Math.floor(approx)-1); ke<=Math.ceil(approx)+2; ke++){
-          var me = ke / ing.q;
-          if(me >= rawMult * 0.60 && me <= rawMult * 1.65 + 0.5) addCand(me);
-        }
-      });
-
-      var bestScore = -1e9;
-      Object.keys(candSet).forEach(function(k){
-        var m = candSet[k];
-        var est = base * m;
-        var relDiff = (est - target) / Math.max(1, target);
-        var distPen = relDiff < -0.06 ? (12 + Math.abs(relDiff) * 55) : (relDiff < 0 ? Math.abs(relDiff) * 18 : Math.abs(relDiff) * 12);
-        if(relDiff > 0.55) distPen += (relDiff - 0.55) * 28;
-        var pts = 0;
-        recipe.ingredients.forEach(function(ing){ pts += cleanlinessScore(ing.q * m, ing.egg); });
-        var multBonus = Math.abs(m - Math.round(m)) <= 0.01 ? 3.5 : (Math.abs(m*2 - Math.round(m*2)) <= 0.01 ? 2 : 0);
-        var score = pts + multBonus - distPen;
-        if(score > bestScore){ bestScore = score; bestMult = m; }
-      });
-    }
-
-    function pluralizeUnit(u, numericVal){
-      if(!u) return '';
-      if(u === 'cup' || u === 'cups') return numericVal > 1.001 ? 'cups' : 'cup';
-      return u;
-    }
-
-    var actual = Math.max(1, Math.round(base * bestMult));
-    var eggs = [];
-    var items = recipe.ingredients.map(function(ing){
-      var scaledVal = ing.q * bestMult;
-      var sq = snapBakerQty(scaledVal, ing.u, ing.egg, smartRound);
-      var su = pluralizeUnit(ing.u, scaledVal);
-      var scaledText = scaleInlineWeights(ing.i, bestMult, smartRound);
-      if(ing.egg) eggs.push(sq + ' ' + scaledText);
-      return { orig: ing.orig + (ing.u ? ' ' + ing.u : ''), scaled: sq + (su ? ' ' + su : ''), item: scaledText, egg: ing.egg };
-    });
-
-    var mlbl = (Math.round(bestMult * 100) / 100) + '×';
-    var reason;
-    if(!smartRound){
-      reason = 'Exact math for ' + target + ' ' + recipe.unitLabel + ' (' + mlbl + ' of base ' + base + ').';
-    } else if(actual !== target && eggs.length){
-      reason = 'Adjusted ' + target + ' → ' + actual + ' ' + recipe.unitLabel + ' (' + mlbl + ') so eggs stay whole (' + eggs.join(', ') + ') and fractions stay clean.';
-    } else if(eggs.length){
-      reason = 'Clean ' + mlbl + ' batch (' + actual + ' ' + recipe.unitLabel + ') with whole eggs (' + eggs.join(', ') + ').';
-    } else {
-      reason = 'Clean ' + mlbl + ' batch (' + actual + ' ' + recipe.unitLabel + ').';
-    }
-
-    return { mlbl: mlbl, actual: actual, unitLabel: recipe.unitLabel, reason: reason, items: items };
-  }
-
-  var activeKey = 'cookies';
-  var input = document.getElementById('targetYield');
-  var smartToggle = document.getElementById('smartRound');
-  var multPill = document.getElementById('multPill');
-  var yieldPill = document.getElementById('yieldPill');
-  var reasonText = document.getElementById('reasonText');
-  var ingBody = document.getElementById('ingBody');
-
-  function render(){
-    var rec = RECIPES[activeKey];
-    var target = Math.max(1, Math.min(500, parseInt(input.value, 10) || rec.base));
-    var res = smartBakeScale(rec, target, smartToggle.checked);
-    multPill.textContent = res.mlbl + ' batch';
-    yieldPill.textContent = res.actual + ' ' + res.unitLabel;
-    reasonText.textContent = res.reason;
-    ingBody.innerHTML = '';
-    res.items.forEach(function(it){
-      var tr = document.createElement('tr');
-      var td1 = document.createElement('td'); td1.className = 'num'; td1.textContent = it.orig;
-      var td2 = document.createElement('td'); td2.className = 'num scaled-qty'; td2.textContent = it.scaled;
-      var td3 = document.createElement('td'); td3.textContent = it.item;
-      if(it.egg){
-        var b = document.createElement('span'); b.className = 'egg-badge'; b.textContent = 'whole egg';
-        td3.appendChild(b);
-      }
-      tr.appendChild(td1); tr.appendChild(td2); tr.appendChild(td3);
-      ingBody.appendChild(tr);
-    });
-  }
-
-  document.querySelectorAll('.tab-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      document.querySelectorAll('.tab-btn').forEach(function(b){ b.classList.remove('active'); });
-      btn.classList.add('active');
-      activeKey = btn.getAttribute('data-recipe');
-      input.value = Math.round(RECIPES[activeKey].base * 1.5);
-      render();
-    });
-  });
-
-  document.querySelectorAll('.preset-btn').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var m = btn.getAttribute('data-mult');
-      var v = btn.getAttribute('data-val');
-      if(m) input.value = Math.max(1, Math.round(RECIPES[activeKey].base * parseFloat(m)));
-      else if(v) input.value = parseInt(v, 10);
-      render();
-    });
-  });
-
-  input.addEventListener('input', render);
-  smartToggle.addEventListener('change', render);
-  render();
-})();
-</script>
 </body>
 </html>

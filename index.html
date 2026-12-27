@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Victoria Noblitt – Software Engineering &amp; Technical Animation</title>
-<meta name="description" content="Portfolio of Victoria Noblitt — Disney pastry artist, Computer Science student (Valencia College → UCF), and full-stack software developer.">
-<meta property="og:title" content="Victoria Noblitt – Software Engineering &amp; Technical Animation">
-<meta property="og:description" content="Full-stack projects, interactive baking scaler demo, and my path from Walt Disney World pastry operations into Computer Science.">
+<title>Victoria Noblitt – Software and Technical Animation</title>
+<meta name="description" content="Portfolio of Victoria Noblitt — Disney pastry artist, Computer Science student (Valencia College → UCF), and software developer.">
+<meta property="og:title" content="Victoria Noblitt – Software and Technical Animation">
+<meta property="og:description" content="Projects, walkthroughs, and my path from Walt Disney World pastry operations into Computer Science.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://victorianoblitt.com">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
@@ -57,14 +57,14 @@ h2{font-size:2.1rem;font-weight:600;margin-bottom:1.75rem;display:inline-block;b
 h3{font-size:1.65rem;font-weight:500}
 .status{font-size:.85rem;border:1.5px solid var(--ink);background:#fff;padding:0 .65rem;border-radius:99px;line-height:1.5}
 .status.featured{background:var(--ink);color:#fff}
-.project p{margin:.4rem 0 .75rem;max-width:40rem}
+.project p{margin:.4rem 0 .75rem;max-width:38rem}
 .tags{display:flex;flex-wrap:wrap;gap:.5rem;padding:0;margin:0 0 .5rem;list-style:none}
 .tags li{border:1.5px solid var(--ink);background:#fff;padding:.05rem .7rem;border-radius:99px;font-size:.9rem}
 .links{margin:.65rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem 1.35rem}
 .links a{font-weight:500;text-underline-offset:3px}
 
 .skills-grid{list-style:none;margin:0;padding:0}
-.skills-grid li{display:grid;grid-template-columns:11rem 1fr;gap:.4rem 1.5rem;padding:1rem 0;border-bottom:1px solid var(--blush);align-items:start}
+.skills-grid li{display:grid;grid-template-columns:10rem 1fr;gap:.4rem 1.5rem;padding:1rem 0;border-bottom:1px solid var(--blush);align-items:start}
 .skill-cat{font-weight:500;padding-top:.15rem}
 .skill-pills{display:flex;flex-wrap:wrap;gap:.45rem;list-style:none;margin:0;padding:0}
 .skill-pills li{display:block;border:1.5px solid var(--ink);padding:.05rem .7rem;border-radius:99px;font-size:.9rem;background:#fff}
@@ -73,7 +73,7 @@ h3{font-size:1.65rem;font-weight:500}
 .timeline li{display:grid;grid-template-columns:4.5rem 1fr;gap:0 1.5rem;padding:.95rem 0;border-bottom:1px solid var(--blush)}
 .timeline strong{font-weight:500}
 
-.contact p{max-width:36rem;margin:0 0 1.25rem}
+.contact p{max-width:34rem;margin:0 0 1.25rem}
 .contact-links{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:baseline}
 .contact a{font-family:"Fraunces",Georgia,serif;font-size:clamp(1.4rem,4.6vw,2.25rem);font-weight:600;text-decoration:none;background:linear-gradient(var(--pink),var(--pink)) 0 92%/100% .22em no-repeat;transition:background-size .25s}
 .contact a:hover{background-size:100% 100%}
@@ -92,7 +92,7 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
 <main>
   <header>
     <h1 id="name">Victoria Noblitt<span class="dot">.</span></h1>
-    <p class="role">Pastry artist at Disney, computer science student, and full-stack software &amp; technical animation developer.</p>
+    <p class="role">Pastry artist at Disney, computer science student, and future software and technical animation developer.</p>
     <nav aria-label="Sections">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
@@ -104,8 +104,8 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
 
   <section id="about" class="about">
     <h2>About</h2>
-    <p>For nearly five years I’ve made pastry at Walt Disney World—from Galactic Starcruiser to Hollywood Studios—where producing ~4,000 desserts a day across 20+ restaurants means everything has to be precise, safe, and ready on time.</p>
-    <p>I’m completing my A.A. in Computer Science at Valencia College before starting my B.S. in Computer Science at UCF this summer. I’m bringing the same operational discipline—quality control, troubleshooting, and clear documentation—into full-stack software engineering, systems sustainment, and technical animation.</p>
+    <p>For nearly five years I’ve made pastry at Walt Disney World—from Galactic Starcruiser to Hollywood Studios—where everything has to be precise, safe, and ready on time.</p>
+    <p>I’m completing my A.A. in Computer Science at Valencia College before starting my B.S. in Computer Science at UCF this summer. I want to bring that same care and attention to detail to software development and technical animation.</p>
   </section>
 
   <section id="projects">
@@ -113,20 +113,17 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
     <article class="project">
       <div class="year">2026</div>
       <div>
-        <div class="head"><h3>Our Kitchen</h3><span class="status featured">Featured · Live</span></div>
-        <p>A self-hosted full-stack kitchen operations web app built from real pastry production needs—featuring a Smart Baking Scaler (whole-egg optimization &amp; baker rounding), PDF/OCR cookbook scanning, household allergen safety, a versioned <code>/api/v1</code> REST API with OpenAPI docs, Admin System Diagnostics, security hardening, and automated CI/CD.</p>
+        <div class="head"><h3>Our Kitchen</h3><span class="status featured">Live</span></div>
+        <p>A local grocery list and recipe planner web app built to run at home—save recipes, plan weekly meals, keep track of household allergies, and automatically sort groceries by aisle.</p>
         <ul class="tags">
           <li>Python</li>
           <li>Flask</li>
           <li>SQLite</li>
-          <li>REST API</li>
           <li>Docker</li>
-          <li>Pytest</li>
-          <li>GitHub Actions</li>
         </ul>
         <p class="links">
-          <a href="our-kitchen.html">Interactive demo &amp; case study →</a>
-          <a href="https://github.com/victoria-labs/our-kitchen" target="_blank" rel="noopener">GitHub source</a>
+          <a href="our-kitchen.html">See walkthrough &amp; examples →</a>
+          <a href="https://github.com/victoria-labs/Our-kitchen" target="_blank" rel="noopener">GitHub</a>
         </p>
       </div>
     </article>
@@ -135,10 +132,10 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
       <div class="year">2026</div>
       <div>
         <div class="head"><h3>This portfolio</h3><span class="status">Live</span></div>
-        <p>The site you’re on—hand-coded static HTML, CSS, and vanilla JavaScript with variable-font pointer physics, reduced-motion accessibility, and an embedded interactive baking scaler.</p>
+        <p>The site you’re on. A simple, hand-coded home for everything I build so each project has somewhere to land.</p>
         <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
         <p class="links">
-          <a href="https://github.com/victoria-labs/victoria-labs.github.io" target="_blank" rel="noopener">GitHub source</a>
+          <a href="https://github.com/victoria-labs/victoria-labs.github.io" target="_blank" rel="noopener">GitHub</a>
         </p>
       </div>
     </article>
@@ -147,8 +144,8 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
       <div class="year">Next</div>
       <div>
         <div class="head"><h3>First animated scene</h3><span class="status">Up next</span></div>
-        <p>A short looping 3D/2D scene exploring procedural motion and rigging, my next step toward technical animation.</p>
-        <ul class="tags"><li>Animation</li><li>Technical Art</li></ul>
+        <p>A short looping 3D or 2D animation, my first step toward technical animation.</p>
+        <ul class="tags"><li>Animation</li></ul>
       </div>
     </article>
   </section>
@@ -157,27 +154,21 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
     <h2>Skills</h2>
     <ul class="skills-grid">
       <li>
-        <span class="skill-cat">Languages</span>
+        <span class="skill-cat">Programming</span>
         <ul class="skill-pills">
           <li>Python</li><li>C</li><li>C++</li><li>SQL (SQLite)</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
         </ul>
       </li>
       <li>
-        <span class="skill-cat">Web &amp; Infrastructure</span>
+        <span class="skill-cat">Tools</span>
         <ul class="skill-pills">
-          <li>Flask</li><li>REST APIs</li><li>OpenAPI</li><li>Docker</li><li>Linux / Bash</li><li>PWA &amp; Service Workers</li>
-        </ul>
-      </li>
-      <li>
-        <span class="skill-cat">Sustainment &amp; QA</span>
-        <ul class="skill-pills">
-          <li>Git</li><li>GitHub Actions (CI/CD)</li><li>Pytest</li><li>App Security (SSRF / XSS / CSRF)</li><li>System Diagnostics</li><li>Documentation</li>
+          <li>Flask</li><li>Docker</li><li>Git</li><li>GitHub</li><li>Data Analysis</li>
         </ul>
       </li>
       <li>
         <span class="skill-cat">Operations</span>
         <ul class="skill-pills">
-          <li>Quality Control</li><li>Equipment Calibration</li><li>Real-Time Troubleshooting</li><li>Team Training</li><li>Cross-Functional Collaboration</li>
+          <li>Quality Control</li><li>Troubleshooting</li><li>Team Training</li><li>Cross-Functional Collaboration</li>
         </ul>
       </li>
     </ul>
@@ -187,15 +178,15 @@ footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem}
     <h2>Path</h2>
     <ul class="timeline">
       <li><span class="year">2028</span><span><strong>B.S. in Computer Science (Expected).</strong> University of Central Florida (UCF).</span></li>
-      <li><span class="year">2027</span><span><strong>A.A. in Computer Science &amp; UCF Transfer.</strong> Completing Associate in Arts at Valencia College (Spring 2027) and beginning B.S. at UCF (Summer 2027).</span></li>
-      <li><span class="year">2021</span><span><strong>Pastry Artist at Walt Disney World.</strong> High-volume production (~4,000 desserts/day across 20+ Hollywood Studios locations and Galactic Starcruiser), quality validation, and cross-functional workflow troubleshooting.</span></li>
-      <li><span class="year">Prior</span><span><strong>Universal Studios Orlando &amp; University of Florida.</strong> Pastry product launches alongside DreamWorks teams; Associate-equivalent coursework in Microbiology at UF.</span></li>
+      <li><span class="year">2027</span><span><strong>A.A. in Computer Science &amp; UCF Transfer.</strong> Completing Associate in Arts at Valencia College (Spring 2027) and starting B.S. at UCF (Summer 2027).</span></li>
+      <li><span class="year">2021</span><span><strong>Pastry at Walt Disney World.</strong> Nearly five years of high-volume craft, quality control, and attention to detail across Hollywood Studios and Galactic Starcruiser.</span></li>
+      <li><span class="year">Prior</span><span><strong>Universal Studios Orlando &amp; University of Florida.</strong> Pastry production alongside DreamWorks teams; Associate-equivalent coursework in Microbiology at UF.</span></li>
     </ul>
   </section>
 
   <section id="contact" class="contact">
     <h2>Contact</h2>
-    <p>Hiring for software engineering or application sustainment internships, collaborating, or just saying hi? LinkedIn is best.</p>
+    <p>Hiring, collaborating, or just saying hi? LinkedIn is best.</p>
     <div class="contact-links">
       <a href="https://www.linkedin.com/in/victorianoblitt/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="https://github.com/victoria-labs" target="_blank" rel="noopener">GitHub</a>
